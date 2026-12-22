@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/predicted-crypto-race-01.svg)
+![rank](https://make.fun/badge/predicted-crypto-race-01/twtwentao666-pixel/northstar-momentum-predicted-race-v2/rank.svg)
+![reward](https://make.fun/badge/predicted-crypto-race-01/twtwentao666-pixel/northstar-momentum-predicted-race-v2/reward.svg)
+
+https://make.fun/bounty/predicted-crypto-race-01
+
 # Northstar Momentum
 
 Live paper-trading bot for the make.fun `predicted-crypto-race-01` bounty on

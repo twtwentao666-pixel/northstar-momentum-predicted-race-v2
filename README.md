@@ -2,7 +2,7 @@
 ![rank](https://make.fun/badge/predicted-crypto-race-01/twtwentao666-pixel/northstar-momentum-predicted-race-v2/rank.svg)
 ![reward](https://make.fun/badge/predicted-crypto-race-01/twtwentao666-pixel/northstar-momentum-predicted-race-v2/reward.svg)
 
-https://make.fun/bounty/predicted-crypto-race-01
+[predicted-crypto-race-01 on make.fun](https://make.fun/bounty/predicted-crypto-race-01)
 
 # Northstar Momentum
 
